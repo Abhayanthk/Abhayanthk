@@ -10,7 +10,7 @@ I'm a backend engineer who likes working on distributed systems. Right now I'm f
 
 - **Contributing** to [volcano-sh/kthena](https://github.com/volcano-sh/kthena), LLM serving on Kubernetes, and [velero-io/velero](https://github.com/velero-io/velero), backup and restore for Kubernetes. They're where most of my open-source time goes right now.
 - **Learning** Go and Kubernetes internals.
-- **Practicing** <!-- practice:start -->DSA and problem solving in contests: [Codeforces Specialist](https://codeforces.com/profile/Harly24) (max 1484) over 74 rated rounds.<!-- practice:end -->
+- **Practicing** <!-- practice:start -->DSA and problem solving in contests: [Codeforces Specialist](https://codeforces.com/profile/Harly24) (max 1484) over 75 rated rounds.<!-- practice:end -->
 
 ## Open source
 

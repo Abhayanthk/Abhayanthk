@@ -224,11 +224,11 @@
   },
   "codeforces": {
     "handle": "Harly24",
-    "rating": 1257,
+    "rating": 1261,
     "rank": "pupil",
     "maxRating": 1484,
     "maxRank": "specialist",
-    "contests": 74,
+    "contests": 75,
     "history": [
       358,
       618,
@@ -303,7 +303,8 @@
       1269,
       1258,
       1247,
-      1257
+      1257,
+      1261
     ]
   },
   "leetcode": {
@@ -312,6 +313,6 @@
     "contests": 57,
     "topPercentage": 6.83,
     "badge": null,
-    "solved": 601
+    "solved": 604
   }
 }

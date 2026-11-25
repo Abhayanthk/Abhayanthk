@@ -4,6 +4,14 @@
       {
         "owner": "volcano-sh",
         "repo": "kthena",
+        "number": 1973,
+        "title": "model-serving: fix flaky controller tests",
+        "url": "https://github.com/volcano-sh/kthena/pull/1973",
+        "mergedAt": "2026-11-25T02:45:24Z"
+      },
+      {
+        "owner": "volcano-sh",
+        "repo": "kthena",
         "number": 2068,
         "title": "docs: add the required panic period to the autoscaler examples",
         "url": "https://github.com/volcano-sh/kthena/pull/2068",
@@ -314,6 +322,6 @@
     "contests": 57,
     "topPercentage": 6.83,
     "badge": null,
-    "solved": 604
+    "solved": 605
   }
 }

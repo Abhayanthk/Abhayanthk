@@ -4,6 +4,14 @@
       {
         "owner": "volcano-sh",
         "repo": "kthena",
+        "number": 2114,
+        "title": "autoscaler: keep stabilization windows after controller restart or policy change",
+        "url": "https://github.com/volcano-sh/kthena/pull/2114",
+        "mergedAt": "2026-12-01T06:25:30Z"
+      },
+      {
+        "owner": "volcano-sh",
+        "repo": "kthena",
         "number": 2152,
         "title": "docs: fix examples rejected by the API server",
         "url": "https://github.com/volcano-sh/kthena/pull/2152",
@@ -186,7 +194,7 @@
         "mergedAt": "2026-09-09T10:17:52Z"
       }
     ],
-    "issuesReported": 15,
+    "issuesReported": 16,
     "orgs": [
       {
         "login": "kubearmor",

@@ -2,6 +2,14 @@
   "openSource": {
     "merged": [
       {
+        "owner": "velero-io",
+        "repo": "velero",
+        "number": 10863,
+        "title": "Create the VolumeGroupSnapshot restore stub with every member's snapshot handle",
+        "url": "https://github.com/velero-io/velero/pull/10863",
+        "mergedAt": "2026-12-13T08:22:50Z"
+      },
+      {
         "owner": "volcano-sh",
         "repo": "kthena",
         "number": 2114,

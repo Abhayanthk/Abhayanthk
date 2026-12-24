@@ -4,6 +4,22 @@
       {
         "owner": "velero-io",
         "repo": "velero",
+        "number": 11028,
+        "title": "Fix informer cache test broken by the new watch check",
+        "url": "https://github.com/velero-io/velero/pull/11028",
+        "mergedAt": "2026-12-24T06:06:30Z"
+      },
+      {
+        "owner": "velero-io",
+        "repo": "velero",
+        "number": 10926,
+        "title": "Copy the informer cache object before restore changes it",
+        "url": "https://github.com/velero-io/velero/pull/10926",
+        "mergedAt": "2026-12-23T18:01:25Z"
+      },
+      {
+        "owner": "velero-io",
+        "repo": "velero",
         "number": 10863,
         "title": "Create the VolumeGroupSnapshot restore stub with every member's snapshot handle",
         "url": "https://github.com/velero-io/velero/pull/10863",
